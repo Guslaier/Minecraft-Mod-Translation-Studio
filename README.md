@@ -1,40 +1,66 @@
 # ⚙️ Minecraft Mod Translation Studio
 
-เครื่องมือสำหรับผู้พัฒนาและผู้เล่นที่ต้องการแปลภาษาและสร้าง Resource Pack แปลไทยสำหรับตัวเกม Minecraft ทั้งระบบ (Vanilla, Mods & Modpacks) ได้อย่างรวดเร็วและจบในที่เดียว
+โปรแกรมแปล Minecraft เป็นภาษาไทย ทั้งตัวเกม ม็อด และม็อดแพ็ค ทำทีละขั้นจนติดตั้งลงเกมให้เสร็จ ผู้เล่นทั่วไปใช้ได้โดยไม่ต้องรู้เรื่องไฟล์ม็อด
 
 ---
 
 <p align="center">
-<img width="33%" alt="Screenshot 2026-08-22 235934" src="https://github.com/user-attachments/assets/a73dafc0-6686-49d5-a53b-085800bc71a0" />
-<img width="33%" alt="Screenshot 2026-08-23 000456" src="https://github.com/user-attachments/assets/eafbac46-03e0-488b-8ea5-7b2f71a4e45d" />
-<img width="33%" alt="Screenshot 2026-08-23 000555" src="https://github.com/user-attachments/assets/c65b726b-0166-40d4-af01-929b2a29d09c" />
-</p>
-<p align="center">
-
+<img width="33%" alt="หน้าเลือกเกมที่พบในเครื่อง" src="https://raw.githubusercontent.com/Guslaier/Minecraft-Mod-Translation-Studio/main/images/1-choose-game.png" />
+<img width="33%" alt="หน้าเลือกสิ่งที่จะแปล" src="https://raw.githubusercontent.com/Guslaier/Minecraft-Mod-Translation-Studio/main/images/2-choose-text.png" />
+<img width="33%" alt="หน้าแปลเสร็จพร้อมตัวอย่างคำแปล" src="https://raw.githubusercontent.com/Guslaier/Minecraft-Mod-Translation-Studio/main/images/3-translated.png" />
 </p>
 
 ---
 
-## 📥 การดาวน์โหลดและติดตั้ง
+## 📥 ดาวน์โหลด
 
-โปรแกรมนี้เป็นแบบ Portable สามารถเปิดใช้งานได้ทันทีโดยไม่ต้องติดตั้ง:
+ไม่ต้องติดตั้ง ใช้กับ Windows 64 บิต
 
-1. ไปที่เมนู **[Releases](../../releases/latest)**
-2. ดาวน์โหลดไฟล์ Minecraft Mod Translation Studio 1.2.1.exe
-3. ดับเบิลคลิกเพื่อเปิดโปรแกรมและเริ่มต้นใช้งานได้ทันที
+1. ไปที่ **[Releases](../../releases/latest)**
+2. ดาวน์โหลดไฟล์ `.exe` ตัวล่าสุด
+3. ดับเบิลคลิกเพื่อเปิดโปรแกรม
+
+ถ้า Windows ขึ้นเตือนว่าไม่รู้จักโปรแกรม เป็นเพราะไฟล์นี้ยังไม่มีลายเซ็นดิจิทัล ให้ดูว่าดาวน์โหลดจากหน้านี้ แล้วกด **More info** → **Run anyway**
 
 ---
 
-## 🌟 ฟีเจอร์หลัก (Key Features)
+## 🎮 วิธีใช้
 
-- **FTB Quests Auto-Converter**: สแกนไฟล์ .snbt แปลงข้อความดิบให้เป็น Translation Keys อัตโนมัติ พร้อมระบบสำรองไฟล์แบบ 100%
-- **Dual-System Resource Pack Manager**: จัดการลำดับการโหลด Resource Pack รองรับทั้งระบบ **Paxi Mod** และตัวเกมปกติ (**Vanilla / options.txt**)
-- **Deep Mod Scanner & JSON Recovery**: ระบบสแกนไฟล์ .jar และ .zip เชิงลึก พร้อมระบบซ่อมแซมไฟล์ JSON ที่ผิดพลาด (Error Recovery) อัตโนมัติ
-- **Category Filter & Hard Bypass**: ระบบตัวกรองหมวดหมู่แบบละเอียด (ไอเทม, เควสต์, อื่นๆ) และระบบป้องกันการแปลทับโค้ดระบบเกม (เช่น key., stat.)
-- **High-Concurrency Auto-Translator**: ระบบแปลภาษาความเร็วสูงแบบ Multi-threading รองรับทั้ง **Google Translate API** และ **Local LLM / Custom AI (LM Studio, Ollama, OpenAI)** ในตัวแอปโดยตรง พร้อมระบบป้องกันโค้ดเกมพัง
-- **External AI Integration**: รองรับการหั่นไฟล์ (Chunking) เพื่อนำออกไปให้ AI ภายนอกเช่น ChatGPT, Claude หรือ Gemini แปล และนำเข้ากลับมาเป็น Zip ได้
-- **Native Font Injection**: ระบบฝังฟอนต์ภาษาไทย (Arabica) ลงใน Resource Pack ให้โดยอัตโนมัติ หมดปัญหาฟอนต์อ่านไม่ออก
-- **Fast, Portable & Modern UI**: ทำงานรวดเร็วระดับ Native และไม่ต้องติดตั้ง มาพร้อมดีไซน์อินเทอร์เฟซสไตล์ Steampunk Fantasy ที่สวยงามและใช้งานง่าย
+1. **เลือกเกม**: โปรแกรมหาเกมจาก Minecraft Launcher, TLauncher และ CurseForge ให้ ถ้าเก็บเกมไว้ที่อื่นก็เลือกโฟลเดอร์เองได้
+2. **เลือกสิ่งที่จะแปล**: จะแปลชื่อไอเทมด้วยหรือเก็บชื่ออังกฤษไว้ก็ได้ ถ้ามีไฟล์คำแปลอยู่แล้วให้เลือก “มีอยู่แล้ว”
+3. **แปลภาษา**: ให้ Google แปลให้ หรือดาวน์โหลดไฟล์ไปให้ ChatGPT, Claude หรือ Gemini แปล แล้วนำกลับเข้ามา
+4. **ติดตั้งลงเกม**: โปรแกรมสร้างแพ็คภาษาไทยและเปิดใช้ให้ แล้วเปิดเกมเล่นได้เลย
+
+---
+
+## 🚀 มีอะไรใหม่ในเวอร์ชัน 1.4.0
+
+- 🧭 **หน้าจอใหม่ทั้งหมด**: ทำทีละขั้น 4 ขั้น
+- 🎮 **หาเกมให้เอง**: แสดงเกมและโปรไฟล์ที่มีในเครื่อง
+- 📂 **ใช้คำแปลที่มีอยู่แล้ว**: นำเข้าทั้งโฟลเดอร์ หลายไฟล์ `.json` / `.zip` หรือแพ็คไทยที่เคยติดตั้ง ลากมาวางได้
+- ⛏️ **รองรับ Minecraft 1.12 - 1.12.2**
+- 🧱 **แปลข้อความของตัวเกมด้วย** สำหรับม็อดแพ็คจาก CurseForge
+- 🏷️ **เก็บชื่ออังกฤษได้ครบขึ้น** รวมถึงชื่อไอเทมยาวและชื่อของดรอปในม็อดแพ็ค
+- 💾 **ปิดโปรแกรมแล้วแปลต่อได้** ไม่ต้องเริ่มใหม่
+
+ดูรายละเอียดทุกเวอร์ชันได้ที่ **[Releases](../../releases)**
+
+---
+
+## 🌟 ทำอะไรได้บ้าง
+
+- **แปลอัตโนมัติด้วย Google Translate**: พักกลางทางแล้วแปลต่อได้ และรักษารหัสสีกับตัวแปรของเกม เช่น `§a`, `%s` ไว้
+- **ให้ AI อื่นแปล**: แบ่งข้อความเป็นหลายไฟล์พร้อมคำสั่งสำหรับ AI แล้วนำกลับเข้ามาทั้งโฟลเดอร์ได้ พร้อมบอกว่าขาดกี่ข้อความ
+- **แปลดาต้าแพ็คและ Origins**: เช่น Origins, Puffish Skills และ Advancements
+- **แปลเควสต์ FTB Quests**: เตรียมไฟล์เควสต์ให้แปลได้ และสำรองไฟล์เดิมไว้
+- **จัดลำดับแพ็คให้**: รองรับทั้งเกมปกติและม็อดแพ็คที่ใช้ Paxi
+- **ใส่ฟอนต์ไทยในแพ็ค**: ใช้ได้กับ Minecraft 1.13 ขึ้นไป
+
+---
+
+## ⛏️ สำหรับ Minecraft 1.12
+
+เกมรุ่นนี้ใส่ฟอนต์ผ่าน Resource Pack ไม่ได้ ควรลงม็อด [ThaiFixes](https://github.com/lion328/thaifixes/releases/tag/4.8.1-1.12.2) เพื่อให้สระและวรรณยุกต์อยู่ถูกที่
 
 ---
 *หมายเหตุ: Repository นี้ใช้สำหรับแจกจ่ายไฟล์โปรแกรม (Releases) เท่านั้น*
